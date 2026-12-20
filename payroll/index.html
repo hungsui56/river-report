@@ -11,14 +11,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#F6EEE6">
+<meta name="theme-color" content="#FBF7EC">
 <meta name="robots" content="noindex,nofollow">
 <style>
-  html,body{margin:0;height:100%;background:#F6EEE6;overflow:hidden}
+  html,body{margin:0;height:100%;background:#FBF7EC;overflow:hidden}
   body{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);box-sizing:border-box;
        font:15px -apple-system,"PingFang TC","Noto Sans TC",sans-serif;color:#3b2f27}
-  iframe{display:block;width:100%;height:100%;border:0;background:#F6EEE6}
-  #wait{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F6EEE6;transition:opacity .3s}
+  iframe{display:block;width:100%;height:100%;border:0;background:#FBF7EC}
+  #wait{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#FBF7EC;transition:opacity .3s}
   #wait img{width:96px;height:96px;border-radius:22%}
   #wait.done{opacity:0;pointer-events:none}
 </style>
@@ -28,7 +28,7 @@
 <div id="wait"><img src="icon-192.png" alt=""><div>載入中…</div></div>
 <script>
   // River Payroll 的 Apps Script 網頁（/exec 網址）
-  var APP_URL = "__PAYROLL_EXEC_URL__";
+  var APP_URL = "https://script.google.com/macros/s/AKfycby3zZxN-8SHmI5H9FH18P-w5Gc6GcdVbDok0or4aiBvsfILqQEhnQjy11nKAZOLd1IDQw/exec";
   var f = document.getElementById('app');
   f.addEventListener('load', function(){ document.getElementById('wait').classList.add('done'); });
   f.src = APP_URL;
